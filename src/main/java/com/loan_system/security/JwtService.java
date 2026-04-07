@@ -24,14 +24,13 @@ public class JwtService {
 
     // generating token from email
     public String generateToken(String email){
-        String token = Jwts.builder()
+
+        return Jwts.builder()
                 .subject(email)
                 .issuedAt(new Date())
                 .expiration(new Date(System.currentTimeMillis() + expirationTime))
                 .signWith(getSigningKey())
                 .compact();
-
-        return token;
     }
 
     // extracting email

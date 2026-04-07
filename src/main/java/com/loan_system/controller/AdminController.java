@@ -1,4 +1,4 @@
-package com.loan_system.controller.admin;
+package com.loan_system.controller;
 
 import com.loan_system.dto.request.LoanStatusRequest;
 import com.loan_system.dto.response.LoanResponse;

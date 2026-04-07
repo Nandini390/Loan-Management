@@ -56,15 +56,6 @@ public class GlobalExceptionHandler {
         return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(errorResponse);
     }
 
-//    @ExceptionHandler(Exception.class)
-//    public ResponseEntity<ErrorResponse> handleGlobalException(Exception e){
-//        ErrorResponse errorResponse = ErrorResponse.builder()
-//                .message("Something went wrong")
-//                .status(HttpStatus.INTERNAL_SERVER_ERROR.value())
-//                .timestamp(LocalDateTime.now())
-//                .build();
-//        return ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR).body(errorResponse);
-//    }
 
 
 }

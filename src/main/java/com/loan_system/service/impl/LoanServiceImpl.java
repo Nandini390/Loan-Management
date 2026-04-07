@@ -12,6 +12,7 @@ import com.loan_system.repository.LoanApplicationRepository;
 import com.loan_system.repository.UserRepository;
 import com.loan_system.service.EmiService;
 import com.loan_system.service.LoanService;
+import lombok.RequiredArgsConstructor;
 import org.modelmapper.ModelMapper;
 import org.springframework.stereotype.Service;
 
@@ -19,19 +20,13 @@ import java.time.LocalDateTime;
 import java.util.List;
 
 @Service
+@RequiredArgsConstructor
 public class LoanServiceImpl implements LoanService {
 
     private final LoanApplicationRepository loanApplicationRepository;
     private final UserRepository userRepository;
     private final ModelMapper modelMapper;
     private final EmiService emiService;
-
-    public LoanServiceImpl(LoanApplicationRepository loanApplicationRepository, UserRepository userRepository, ModelMapper modelMapper, EmiService emiService) {
-        this.loanApplicationRepository = loanApplicationRepository;
-        this.userRepository = userRepository;
-        this.modelMapper = modelMapper;
-        this.emiService = emiService;
-    }
 
     @Override
     public LoanResponse applyLoan(Long userId, LoanRequest request) {
